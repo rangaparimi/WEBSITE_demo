@@ -9,6 +9,8 @@ required.
 - `index.html` — page content
 - `style.css` — styling
 
+See [ARCHITECTURE.md](ARCHITECTURE.md) for how the pieces fit together.
+
 ## Usage
 
 Open `index.html` in a browser, or serve the folder with any static file
