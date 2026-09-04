@@ -1,6 +1,6 @@
 # Architecture
 
-A single-page static website. No framework, no build step, no dependencies.
+A single-page static personal website. No build step, no framework, no runtime dependencies — open `index.html` in a browser and it works.
 
 ## File layout
 
@@ -19,18 +19,21 @@ style.css    — all styles (loaded via <link> from index.html)
 | `<main>`   | Three `<section>` cards: About, Skills, Contact |
 | `<footer>` | Copyright line |
 
-## Styling
+## Design decisions
 
-`style.css` uses vanilla CSS with no preprocessor.
+**No JavaScript.** The page is purely HTML + CSS. Interactivity is not needed; removing JS eliminates a whole class of load, parsing, and security concerns.
 
-- Layout: `max-width: 700px` centered column for `<main>`; header and footer span full width.
-- Color: `#2c3e50` (dark blue) for header background and headings; `#f7f7f9` page background; white section cards with a subtle box-shadow.
-- Typography: system font stack (`system-ui`, `-apple-system`, `Segoe UI`, `Roboto`).
-- Responsive: single-column by default; no breakpoints needed at this width.
+**No build tooling.** There is nothing to install, compile, or bundle. A fresh clone is immediately deployable.
+
+**Single CSS file.** The site is small enough that splitting styles would add indirection with no benefit. All rules live in `style.css`, ordered top-to-bottom matching the DOM structure (reset → body → header → main → sections → footer).
+
+**System font stack.** `system-ui, -apple-system, Segoe UI, Roboto, sans-serif` renders native to the OS — no font download, no flash of unstyled text, no external dependency.
+
+**Max-width constraint on `main`.** `max-width: 700px` keeps line lengths readable on wide screens without media queries.
 
 ## Deployment
 
-Drop the two files anywhere that serves static files — a browser opening `index.html` directly, GitHub Pages, Netlify, Vercel, or any plain HTTP server. No compilation or install step.
+Any static host works. GitHub Pages is the zero-config option: repo **Settings → Pages → Deploy from branch → main**.
 
 ## Customisation points
 
