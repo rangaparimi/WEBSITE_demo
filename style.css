@@ -17,15 +17,20 @@ header {
   color: #fff;
 }
 
-.avatar {
-  width: 140px;
-  height: 140px;
-  border-radius: 50%;
-  border: 4px solid #fff;
+.logo-icon {
+  font-size: 3rem;
+  color: #f39c12;
+  margin-bottom: 0.5rem;
 }
 
 header h1 {
-  margin: 1rem 0 0.25rem;
+  margin: 0.5rem 0 0.25rem;
+  font-size: 2rem;
+  letter-spacing: 0.05em;
+}
+
+header h1 sup {
+  font-size: 0.6em;
 }
 
 .tagline {
@@ -56,11 +61,41 @@ ul {
   padding-left: 1.25rem;
 }
 
+address {
+  font-style: normal;
+  margin-bottom: 1rem;
+}
+
+address p {
+  margin: 0.5rem 0;
+}
+
+address a {
+  color: #2c3e50;
+  font-weight: 600;
+}
+
+.hours-table {
+  border-collapse: collapse;
+  width: 100%;
+}
+
+.hours-table td {
+  padding: 0.4rem 0.75rem 0.4rem 0;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.hours-table td:last-child {
+  text-align: right;
+  color: #555;
+}
+
 .links {
   list-style: none;
   padding: 0;
   display: flex;
   gap: 1rem;
+  flex-wrap: wrap;
 }
 
 .links a {
@@ -78,4 +113,8 @@ footer {
   padding: 1.5rem;
   color: #888;
   font-size: 0.9rem;
+}
+
+footer sup {
+  font-size: 0.7em;
 }
