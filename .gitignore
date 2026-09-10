@@ -1,0 +1,13 @@
+# Backend dependencies
+backend/node_modules/
+
+# Sensitive — contains contact details of real people
+backend/enquiries.json
+
+# Environment / secrets
+backend/.env
+.env
+
+# macOS / Windows
+.DS_Store
+Thumbs.db
