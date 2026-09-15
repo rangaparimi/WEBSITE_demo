@@ -4,78 +4,49 @@
 
 body {
   margin: 0;
-  font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
-  font-size: 1rem;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.65;
   color: #111;
   background: #fff;
-  line-height: 1.7;
 }
 
-header {
-  padding: 4rem 1.5rem 3rem;
+.container {
   max-width: 640px;
   margin: 0 auto;
+  padding: 4rem 1.5rem;
+}
+
+/* Header */
+
+header {
+  margin-bottom: 3.5rem;
 }
 
 header h1 {
-  font-size: 2rem;
+  margin: 0 0 0.2rem;
+  font-size: 1.4rem;
   font-weight: 700;
-  margin: 0 0 0.25rem;
-  letter-spacing: -0.01em;
+  letter-spacing: -0.02em;
 }
 
 .tagline {
+  margin: 0 0 1rem;
   color: #666;
-  margin: 0;
-  font-size: 1rem;
-}
-
-main {
-  max-width: 640px;
-  margin: 0 auto;
-  padding: 0 1.5rem 4rem;
-}
-
-section {
-  margin-bottom: 2.5rem;
-}
-
-h2 {
-  font-size: 0.75rem;
-  font-weight: 600;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  color: #999;
-  margin: 0 0 0.75rem;
-}
-
-p {
-  margin: 0;
-  color: #333;
-}
-
-ul {
-  margin: 0;
-  padding-left: 1.25rem;
-  color: #333;
-}
-
-ul li {
-  margin-bottom: 0.25rem;
+  font-size: 0.95rem;
 }
 
 .links {
-  list-style: none;
-  padding: 0;
   display: flex;
-  gap: 1.25rem;
+  flex-wrap: wrap;
+  gap: 0.75rem 1.25rem;
 }
 
 .links a {
   color: #111;
+  font-size: 0.875rem;
   text-decoration: none;
-  font-weight: 500;
-  border-bottom: 1px solid #ddd;
+  border-bottom: 1px solid #ccc;
   padding-bottom: 1px;
   transition: border-color 0.15s;
 }
@@ -84,10 +55,93 @@ ul li {
   border-color: #111;
 }
 
+/* Sections */
+
+section {
+  margin-bottom: 2.5rem;
+}
+
+h2 {
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #999;
+  margin: 0 0 1rem;
+}
+
+p {
+  margin: 0 0 0.75rem;
+  color: #333;
+}
+
+p:last-child {
+  margin-bottom: 0;
+}
+
+p a {
+  color: #111;
+  text-decoration: none;
+  border-bottom: 1px solid #ccc;
+  padding-bottom: 1px;
+  transition: border-color 0.15s;
+}
+
+p a:hover {
+  border-color: #111;
+}
+
+/* Projects */
+
+.projects {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.projects li {
+  display: flex;
+  flex-direction: column;
+  gap: 0.1rem;
+  margin-bottom: 1.1rem;
+}
+
+.projects li:last-child {
+  margin-bottom: 0;
+}
+
+.projects a {
+  color: #111;
+  font-weight: 600;
+  font-size: 0.95rem;
+  text-decoration: none;
+  border-bottom: 1px solid #111;
+  align-self: flex-start;
+}
+
+.projects a:hover {
+  border-bottom-style: dashed;
+}
+
+.projects .meta {
+  font-size: 0.875rem;
+  color: #888;
+}
+
+/* Skills */
+
+.skills {
+  font-size: 0.9rem;
+  color: #444;
+  margin: 0;
+}
+
+/* Footer */
+
 footer {
-  max-width: 640px;
-  margin: 0 auto;
-  padding: 0 1.5rem 2.5rem;
+  margin-top: 4rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid #eee;
   color: #bbb;
-  font-size: 0.85rem;
+  font-size: 0.8rem;
 }
